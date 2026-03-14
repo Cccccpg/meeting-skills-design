@@ -1,0 +1,16 @@
+{
+  "name": "meeting-room-booking",
+  "version": "1.0.0",
+  "description": "查询会议室可用性，自动预订会议室",
+  "author": "会议产品团队",
+  "tags": ["meeting", "room", "booking", "resource"],
+  "required_permissions": [
+    "calendar:calendar",
+    "im:message"
+  ],
+  "triggers": [
+    "预订会议室",
+    "查询会议室",
+    "会议室预约"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "meeting-action-tracker",
+  "version": "1.0.0",
+  "description": "从会议纪要中提取待办事项，跟踪完成状态",
+  "author": "会议产品团队",
+  "tags": ["meeting", "task", "action", "tracker"],
+  "required_permissions": [
+    "im:message",
+    "task:task"
+  ],
+  "triggers": [
+    "提取待办",
+    "跟踪任务",
+    "待办提醒",
+    "任务进度"
+  ]
+}

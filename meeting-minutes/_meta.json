@@ -1,0 +1,19 @@
+{
+  "name": "meeting-minutes",
+  "version": "1.0.0",
+  "description": "自动从会议语音/文字记录生成结构化会议纪要",
+  "author": "会议产品团队",
+  "tags": ["meeting", "minutes", "record", "productivity"],
+  "required_permissions": [
+    "im:message",
+    "drive:drive",
+    "doc:docx"
+  ],
+  "triggers": [
+    "会议纪要",
+    "meeting minutes",
+    "写会议记录",
+    "生成会议总结",
+    "提取待办"
+  ]
+}

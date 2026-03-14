@@ -1,0 +1,16 @@
+{
+  "name": "meeting-analytics",
+  "version": "1.0.0",
+  "description": "统计分析会议数据，生成可视化报告",
+  "author": "会议产品团队",
+  "tags": ["meeting", "analytics", "statistics", "report"],
+  "required_permissions": [
+    "calendar:calendar",
+    "im:message"
+  ],
+  "triggers": [
+    "会议统计",
+    "会议分析",
+    "会议报告"
+  ]
+}

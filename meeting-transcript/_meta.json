@@ -1,0 +1,16 @@
+{
+  "name": "meeting-transcript",
+  "version": "1.0.0",
+  "description": "将会议音频/视频转录为文字，支持说话人识别",
+  "author": "会议产品团队",
+  "tags": ["meeting", "transcript", "asr", "voice"],
+  "required_permissions": [
+    "im:message",
+    "drive:drive"
+  ],
+  "triggers": [
+    "会议录音",
+    "转文字",
+    "语音转写"
+  ]
+}

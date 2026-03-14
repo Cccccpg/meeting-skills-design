@@ -1,0 +1,17 @@
+{
+  "name": "meeting-scheduler",
+  "version": "1.0.0",
+  "description": "创建、管理会议日程，设置提醒，支持周期性会议",
+  "author": "会议产品团队",
+  "tags": ["meeting", "calendar", "schedule"],
+  "required_permissions": [
+    "calendar:calendar",
+    "im:message"
+  ],
+  "triggers": [
+    "安排会议",
+    "创建日程",
+    "预定会议",
+    "修改会议时间"
+  ]
+}
